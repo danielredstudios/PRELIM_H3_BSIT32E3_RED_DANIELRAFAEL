@@ -1,0 +1,6 @@
+@PRELIM_H3_BSIT32E3_RED_DANIELRAFAEL_HostAddress = http://localhost:5014
+
+GET {{PRELIM_H3_BSIT32E3_RED_DANIELRAFAEL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,1 @@
+INSERT INTO Tankers(PlateNumber, Status) VALUES ("ABC-1234", "Active");
